@@ -1,0 +1,15 @@
+# Controlla il catalogo a ogni PR e a ogni push su main (repo pubblico: minuti gratuiti).
+name: Controllo catalogo
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py catalog-v1.json
