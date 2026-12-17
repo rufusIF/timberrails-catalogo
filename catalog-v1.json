@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "published": "2026-12-17",
   "sets": [
     {
@@ -53,6 +53,23 @@
         "en": "Only to test the notification: it will go away soon."
       },
       "added": 4
+    },
+    {
+      "id": "r-prova-4",
+      "brand": "BRIO",
+      "name": {
+        "it": "Quarto set di prova",
+        "en": "Fourth test set"
+      },
+      "pieces": {
+        "C182": 8,
+        "S144": 8
+      },
+      "note": {
+        "it": "Solo per provare la notifica: sparirà presto.",
+        "en": "Only to test the notification: it will go away soon."
+      },
+      "added": 5
     }
   ]
 }
