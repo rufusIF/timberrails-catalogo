@@ -1,6 +1,15 @@
 {
   "schema": 1,
-  "revision": 1,
-  "published": "2026-12-16",
-  "sets": []
+  "revision": 2,
+  "published": "2026-12-17",
+  "sets": [
+    {
+      "id": "r-prova",
+      "brand": "BRIO",
+      "name": { "it": "Set di prova", "en": "Test set" },
+      "pieces": { "C182": 8, "S144": 2 },
+      "note": { "it": "Solo per provare l'app: sparirà presto.", "en": "Only to test the app: it will go away soon." },
+      "added": 2
+    }
+  ]
 }
