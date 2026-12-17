@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "published": "2026-12-17",
   "sets": [
     {
@@ -18,7 +18,8 @@
         "it": "Solo per provare l'app: sparirà presto.",
         "en": "Only to test the app: it will go away soon."
       },
-      "added": 2
+      "added": 2,
+      "hidden": true
     },
     {
       "id": "r-prova-2",
@@ -35,7 +36,8 @@
         "it": "Solo per provare la notifica: sparirà presto.",
         "en": "Only to test the notification: it will go away soon."
       },
-      "added": 3
+      "added": 3,
+      "hidden": true
     },
     {
       "id": "r-prova-3",
@@ -52,7 +54,8 @@
         "it": "Solo per provare la notifica: sparirà presto.",
         "en": "Only to test the notification: it will go away soon."
       },
-      "added": 4
+      "added": 4,
+      "hidden": true
     },
     {
       "id": "r-prova-4",
@@ -69,7 +72,8 @@
         "it": "Solo per provare la notifica: sparirà presto.",
         "en": "Only to test the notification: it will go away soon."
       },
-      "added": 5
+      "added": 5,
+      "hidden": true
     }
   ]
 }
