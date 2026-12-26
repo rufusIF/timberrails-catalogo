@@ -1,6 +1,33 @@
 {
   "schema": 1,
-  "revision": 7,
-  "published": "2026-12-17",
-  "sets": []
+  "revision": 8,
+  "published": "2026-12-26",
+  "sets": [
+    {
+      "id": "r-starter-a",
+      "brand": "BRIO",
+      "name": { "it": "Set ferroviario di partenza A", "en": "Railway Starter Set A" },
+      "pieces": { "C182": 12, "S216": 2, "RAMP216": 2 },
+      "note": { "it": "montagna con galleria fuori", "en": "mountain tunnel not included" },
+      "added": 8,
+      "source": "foglietto BRIO Starter A+B (circuito 1) e scheda Rails of Sheffield, 2026-12-26; dritti lunghi dedotti dal disegno"
+    },
+    {
+      "id": "r-starter-b",
+      "brand": "BRIO",
+      "name": { "it": "Pacchetto binari di partenza B", "en": "Starter Track Pack B" },
+      "pieces": { "BUF40": 1, "SW144": 3, "S54": 4, "S216": 1, "S144": 2, "S108": 2 },
+      "added": 8,
+      "source": "schede Rails of Sheffield, Kids-World, Desertcart; scambi dai disegni del foglietto BRIO Starter A+B, 2026-12-26"
+    },
+    {
+      "id": "r-metro",
+      "brand": "BRIO",
+      "name": { "it": "Set metropolitana", "en": "Metro Railway Set" },
+      "pieces": { "C182": 7, "SW144": 1, "BUF40": 1 },
+      "note": { "it": "galleria e stazione fuori", "en": "tunnel and station not included" },
+      "added": 8,
+      "source": "scheda BRIO US e Rails of Sheffield, 2026-12-26; curve grandi dall'ingombro 66 x 45 cm"
+    }
+  ]
 }
