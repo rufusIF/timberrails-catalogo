@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 8,
-  "published": "2026-12-26",
+  "revision": 9,
+  "published": "2026-12-27",
   "sets": [
     {
       "id": "r-starter-a",
@@ -28,6 +28,16 @@
       "note": { "it": "galleria e stazione fuori", "en": "tunnel and station not included" },
       "added": 8,
       "source": "scheda BRIO US e Rails of Sheffield, 2026-12-26; curve grandi dall'ingombro 66 x 45 cm"
+    },
+    {
+      "id": "r-figure-8",
+      "brand": "BRIO",
+      "name": { "it": "Set classico a otto", "en": "Classic Figure 8 Set" },
+      "pieces": { "C182": 14, "XC182": 1 },
+      "note": { "it": "treno, stazione e alberi fuori", "en": "train, station and trees not included" },
+      "added": 9,
+      "minApp": 2009,
+      "source": "scheda Ravensburger US 63302800 e Rails of Sheffield (14 curve, 1 incrocio, 85 x 45 cm); forma dell'incrocio dalla foto del montaggio, 2026-12-27"
     }
   ]
 }
