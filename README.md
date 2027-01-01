@@ -17,6 +17,7 @@ contiene solo i set aggiunti dopo.
      "name": { "it": "Set ferrovia nella foresta", "en": "Forest Railway Set" },
      "pieces": { "C182": 8, "S144": 2, "SW144": 1 },
      "added": 2,
+     "code": "33028",
      "source": "scheda del negozio X, 2026-12-20"
    }
    ```
@@ -24,6 +25,9 @@ contiene solo i set aggiunti dopo.
      Un id pubblicato non si cancella e non si rinomina: per toglierlo, `"hidden": true`.
    - `pieces`: gli id dei pezzi dell'app (`solver-cli pieces`). Un pezzo che l'app non conosce
      richiede una nuova versione: il set si pubblica con `"minApp": <build>` di quella versione.
+   - `code` (facoltativo): il numero stampato sulla scatola, come lo scrive il produttore
+     (`33028`, `203.300.66`, `IAN 524810`). L'app lo mostra accanto ai pezzi e lo usa nella ricerca;
+     le versioni fino alla 0.9.4 lo ignorano. Lettere, cifre, spazi, punti e trattini, al massimo 20.
    - `added`: la nuova `revision`. `note` (facoltativa) come `name`, in italiano e inglese.
 3. Controlla: `python3 check.py catalog-v1.json` (lo fa anche la Action sulla PR) e, nel repo
    dell'app, `solver-cli catalog check catalog-v1.json`.

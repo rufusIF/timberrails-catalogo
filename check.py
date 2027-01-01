@@ -16,6 +16,7 @@ MAX_SETS = 500
 MAX_COUNT = 200
 MAX_TEXT = 80
 ID = re.compile(r"^r-[a-z0-9][a-z0-9-]{0,39}$")
+CODE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 .-]{0,19}$")
 BRANDS = {"BRIO", "IKEA", "LUPILU"}
 
 # gli id dei set scritti nell'app: un set scaricato non può riusarli
@@ -31,7 +32,7 @@ KNOWN_PIECES = {
     "S54", "S72", "S108", "S144", "S216", "C182", "C90", "RAMP216", "RAMP216D", "SW144", "X116",
     "BUF40", "S54MM", "S54FF", "S108MM", "S108FF", "S144MM", "S144FF", "RAMP216MM", "C182D", "C90D",
     "SWP150", "SWP144", "SWP3", "X108", "X45", "XC182", "SW3", "K216", "D216", "SW108", "SWY90",
-    "SW5", "BUF40M", "T216", "X216", "END54", "END54M", "SW144M", "SW3M", "SWP150M", "SWY90M",
+    "SW5", "BUF40M", "T216", "X216", "END54", "END54M", "SW144M", "SW3M", "SWP150M", "SWY90M", "SW108M", "T216F",
     "C182U", "C182U14", "C182U16", "C182U17", "C182DN", "C182DN14", "C182DN16", "C182DN17", "BRG432",
 }
 
@@ -84,6 +85,8 @@ def problem(s, revision, taken):
         return "minApp non valido"
     if "hidden" in s and not isinstance(s["hidden"], bool):
         return "hidden non valido"
+    if "code" in s and not (isinstance(s["code"], str) and CODE.match(s["code"])):
+        return "code non valido (lettere, cifre, spazi, punti, trattini; al massimo 20)"
     return None
 
 

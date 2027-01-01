@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "revision": 8,
-  "published": "2026-12-26",
+  "revision": 9,
+  "published": "2026-12-27",
   "sets": [
     {
       "id": "r-starter-a",
+      "code": "33773",
       "brand": "BRIO",
       "name": { "it": "Set ferroviario di partenza A", "en": "Railway Starter Set A" },
       "pieces": { "C182": 12, "S216": 2, "RAMP216": 2 },
@@ -14,6 +15,7 @@
     },
     {
       "id": "r-starter-b",
+      "code": "33394",
       "brand": "BRIO",
       "name": { "it": "Pacchetto binari di partenza B", "en": "Starter Track Pack B" },
       "pieces": { "BUF40": 1, "SW144": 3, "S54": 4, "S216": 1, "S144": 2, "S108": 2 },
@@ -22,12 +24,42 @@
     },
     {
       "id": "r-metro",
+      "code": "33513",
       "brand": "BRIO",
       "name": { "it": "Set metropolitana", "en": "Metro Railway Set" },
       "pieces": { "C182": 7, "SW144": 1, "BUF40": 1 },
       "note": { "it": "galleria e stazione fuori", "en": "tunnel and station not included" },
       "added": 8,
       "source": "scheda BRIO US e Rails of Sheffield, 2026-12-26; curve grandi dall'ingombro 66 x 45 cm"
+    },
+    {
+      "id": "r-figure-8",
+      "code": "33028",
+      "brand": "BRIO",
+      "name": { "it": "Set classico a otto", "en": "Classic Figure 8 Set" },
+      "pieces": { "C182": 14, "XC182": 1 },
+      "note": { "it": "treno, stazione e alberi fuori", "en": "train, station and trees not included" },
+      "added": 9,
+      "minApp": 2009,
+      "source": "scheda Ravensburger US 63302800 e Rails of Sheffield (14 curve, 1 incrocio, 85 x 45 cm); forma dell'incrocio dalla foto del montaggio, 2026-12-27"
+    },
+    {
+      "id": "r-lupilu-cantiere-2025",
+      "code": "IAN 485046",
+      "brand": "LUPILU",
+      "name": { "it": "Set treno cantiere 2025", "en": "Construction site train set 2025" },
+      "pieces": { "C182": 8, "C90": 2, "S144": 2, "S108": 5, "S54": 1, "SW144": 1, "SW144M": 1 },
+      "added": 9,
+      "source": "manuale Lupilu IAN 485046 (lidl.fr), 2026-12-30"
+    },
+    {
+      "id": "r-lupilu-s18",
+      "code": "IAN 485038",
+      "brand": "LUPILU",
+      "name": { "it": "Set treno S 18 pezzi", "en": "Train set S, 18 pieces" },
+      "pieces": { "C90": 8, "S144": 2 },
+      "added": 9,
+      "source": "manuale Lupilu IAN 485038 (lidl.fr): 8 curve 80, 2 dritti 150, 2026-12-30"
     }
   ]
 }
